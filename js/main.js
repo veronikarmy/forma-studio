@@ -4,3 +4,13 @@ const menu = document.querySelector('.menu__list');
 menuBtn.addEventListener('click', () => {
 menu.classList.toggle('active');
 });
+
+
+const swiper = new Swiper('.projects__slider', {
+  loop: true,
+
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  },
+});
